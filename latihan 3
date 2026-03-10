@@ -1,0 +1,10 @@
+<html>
+<frameset rows ="10%,85%,5%">
+<frame src ="judul.html">
+<frameset cols ="25%,75%">
+<frame src ="biodata.html">
+<frame src ="tulisan.html">
+</frameset>
+</frame src ="marquee.html">
+</frameset>
+</html>
